@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NOVARA Studio — Donnez une nouvelle dimension à votre image</title>
+<meta name="description" content="NOVARA Studio, agence créative : affiches, flyers, publications Instagram, menus et identité visuelle sur mesure pour commerces et petites entreprises." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Caveat:wght@600&family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet" />
+<style>
+:root{--bg:#050606;--panel:#0d0f0e;--line:#23282a;--silver:#c9ced1;--ink:#eef1f2;--mute:#8a9296;--green:#39ff88;--gold:#d4af37}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+.caps{font-family:Syncopate,sans-serif;text-transform:uppercase;letter-spacing:.18em}
+.script{font-family:Caveat,cursive;color:var(--green)}
+
+nav{position:sticky;top:0;z-index:50;background:rgba(5,6,6,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.brand{font:700 15px Syncopate;letter-spacing:.25em}
+.brand i{font:600 22px Caveat;color:var(--green);letter-spacing:0;margin-left:6px;font-style:normal}
+nav ul{display:flex;gap:26px;list-style:none;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+nav ul a:hover{color:var(--green)}
+@media(max-width:700px){nav ul{display:none}}
+
+.hero{padding:110px 0 90px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;left:50%;top:50%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;
+  border:1px solid rgba(57,255,136,.25);box-shadow:0 0 80px rgba(57,255,136,.08) inset}
+.hero::after{content:"";position:absolute;left:50%;top:50%;width:380px;height:380px;transform:translate(-50%,-50%) rotate(-20deg);border-radius:50%;
+  border:1px solid rgba(201,206,209,.15)}
+.hero .wrap{position:relative;z-index:1}
+.logo-n{font:700 clamp(70px,14vw,140px)/1 Syncopate;background:linear-gradient(160deg,#fff,#8c9498 55%,#e8ecee);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1{font:700 clamp(26px,5vw,48px)/1.2 Syncopate;letter-spacing:.25em;margin-top:6px}
+.hero .script{font-size:40px;margin-top:-4px}
+.tag{margin:26px auto 8px;font-size:12px;color:var(--silver)}
+.promise{color:var(--mute);font-size:18px;max-width:560px;margin:14px auto 34px}
+.btn{display:inline-block;padding:14px 30px;font:700 12px Syncopate;letter-spacing:.2em;text-transform:uppercase;border:1px solid var(--green);color:var(--green);transition:.2s}
+.btn:hover,.btn.fill{background:var(--green);color:#000}
+.btn.fill:hover{box-shadow:0 0 28px rgba(57,255,136,.5)}
+.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+section{padding:84px 0;border-top:1px solid var(--line)}
+h2{font:700 clamp(20px,3vw,28px) Syncopate;letter-spacing:.2em;text-transform:uppercase;margin-bottom:10px}
+h2 span{color:var(--green)}
+.sub{color:var(--mute);margin-bottom:44px;max-width:620px}
+
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);padding:26px;transition:.25s}
+.card:hover{border-color:var(--green);transform:translateY(-4px)}
+.card .ic{font-size:26px;color:var(--green);margin-bottom:12px}
+.card h3{font:700 13px Syncopate;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.card p{color:var(--mute);font-size:15px}
+
+/* portfolio */
+.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px}
+.work figure{background:var(--panel);border:1px solid var(--line);padding:16px}
+.work figcaption{padding:16px 4px 4px}
+.work .kind{font:700 11px Syncopate;letter-spacing:.2em;color:var(--green);text-transform:uppercase}
+.work h3{font-size:18px;margin:4px 0}
+.work p{color:var(--mute);font-size:14px}
+.work .ben{display:inline-block;margin-top:10px;font-size:12px;border:1px solid var(--line);padding:3px 10px;color:var(--silver)}
+.demo{display:inline-block;margin-top:34px;font-size:13px;color:var(--mute);border-left:2px solid var(--green);padding-left:12px}
+
+/* mock 1: flyer (marque fictive) */
+.flyer{aspect-ratio:4/5;background:linear-gradient(170deg,#1b3b2e,#0e1f18);position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:26px;color:#f4efe4}
+.flyer .top{font:700 11px Syncopate;letter-spacing:.3em;opacity:.8}
+.flyer h4{font:700 44px/1 'Playfair Display',serif;margin-top:8px}
+.flyer h4 em{color:#f6c667;font-style:italic}
+.cup{position:absolute;right:-20px;bottom:70px;width:150px;height:200px;background:linear-gradient(#f6c667,#c9893a);border-radius:12px 12px 40px 40px;transform:rotate(8deg);opacity:.95}
+.cup::before{content:"";position:absolute;inset:-18px 8px auto 8px;height:26px;background:#f4efe4;border-radius:8px}
+.cup::after{content:"☕";position:absolute;inset:60px 0 auto 0;text-align:center;font-size:44px}
+.flyer ul{list-style:none;font-size:14px;line-height:1.9;position:relative;z-index:1}
+.flyer ul li::before{content:"— ";color:#f6c667}
+.flyer .mark{font-size:10px;letter-spacing:.2em;opacity:.7;text-transform:uppercase}
+
+/* mock 2: gaming */
+.game{aspect-ratio:1/1;background:radial-gradient(circle at 70% 30%,#2a1a6e,#0a0818 70%);position:relative;overflow:hidden;padding:26px;display:flex;flex-direction:column;justify-content:space-between}
+.game h4{font:700 34px/1.05 Syncopate;text-transform:uppercase}
+.game h4 b{color:#6ee7ff}
+.game svg{position:absolute;right:14px;bottom:44px;width:62%;filter:drop-shadow(0 0 18px rgba(110,231,255,.5))}
+.game .chips{display:flex;gap:8px;flex-wrap:wrap;position:relative;z-index:1}
+.game .chips span{font-size:11px;border:1px solid #6ee7ff;color:#6ee7ff;padding:3px 10px}
+.game .cta{font:700 11px Syncopate;letter-spacing:.2em;color:#fff;position:relative;z-index:1}
+
+/* mock 3: menu noir & or */
+.menu{aspect-ratio:3/4;background:#0a0a0a;border:1px solid var(--gold);padding:26px;color:#e9dcae;font-family:'Playfair Display',serif;display:flex;flex-direction:column}
+.menu h4{text-align:center;font-size:24px;letter-spacing:.2em;color:var(--gold);margin-bottom:4px}
+.menu .rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:10px 0 14px}
+.menu h5{font-size:12px;letter-spacing:.3em;color:var(--gold);text-transform:uppercase;margin:12px 0 6px;font-weight:500}
+.menu .l{display:flex;justify-content:space-between;font-size:14px;padding:2px 0;border-bottom:1px dotted rgba(212,175,55,.3)}
+
+/* pricing */
+.price{background:var(--panel);border:1px solid var(--line);padding:28px;text-align:center}
+.price .n{font:700 38px Syncopate;color:var(--green);margin:8px 0 2px}
+.price .u{font-size:13px;color:var(--mute)}
+.price h3{font:700 12px Syncopate;letter-spacing:.14em;text-transform:uppercase}
+.incl{margin-top:34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;font-size:14px;color:var(--silver)}
+.incl div{border-left:2px solid var(--green);padding-left:12px}
+.incl small{display:block;color:var(--mute)}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;counter-reset:s}
+.step{border-top:1px solid var(--green);padding-top:14px;counter-increment:s}
+.step::before{content:"0" counter(s);font:700 13px Syncopate;color:var(--green)}
+.step h3{font-size:16px;margin:6px 0}
+.step p{color:var(--mute);font-size:14px}
+
+/* contact */
+.contact{text-align:center}
+.contact .big{font:700 clamp(20px,4vw,34px)/1.3 Syncopate;letter-spacing:.12em;margin-bottom:12px}
+.links{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin:26px 0;color:var(--silver)}
+.links a{border-bottom:1px solid var(--green);padding-bottom:2px}
+footer{padding:34px 0;border-top:1px solid var(--line);text-align:center;color:var(--mute);font-size:12px;letter-spacing:.1em}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top">NOVARA<i>Studio</i></a>
+  <ul><li><a href="#services">Services</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#tarifs">Tarifs</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="logo-n">N</div>
+  <h1>NOVARA</h1>
+  <div class="script">Studio</div>
+  <p class="tag caps">Créer • Communiquer • Développer</p>
+  <p class="promise">Donnez une nouvelle dimension à votre image. Des visuels sur mesure pour les commerces et les petites entreprises.</p>
+  <div class="btns"><a class="btn fill" href="#contact">Demander un visuel</a><a class="btn" href="#realisations">Voir les réalisations</a></div>
+</div></header>
+
+<section id="services"><div class="wrap">
+  <h2>Nos <span>services</span></h2>
+  <p class="sub">Qualité premium, créations sur mesure, livraison rapide et accompagnement personnalisé.</p>
+  <div class="grid4">
+    <div class="card"><div class="ic">▣</div><h3>Affiches &amp; flyers</h3><p>Promotions, événements, ouverture : un visuel qui attire l'œil en vitrine comme sur téléphone.</p></div>
+    <div class="card"><div class="ic">◉</div><h3>Publications Instagram</h3><p>Des posts cohérents avec votre univers, pour faire vivre votre communauté.</p></div>
+    <div class="card"><div class="ic">☰</div><h3>Menus &amp; cartes</h3><p>Une carte lisible et élégante qui valorise votre offre et vos prix.</p></div>
+    <div class="card"><div class="ic">✦</div><h3>Identité visuelle</h3><p>Logo, couleurs, typographies : une image de marque claire et reconnaissable.</p></div>
+  </div>
+</div></section>
+
+<section id="realisations"><div class="wrap">
+  <h2>Nos <span>réalisations</span></h2>
+  <p class="sub">Trois créations de démonstration, réalisées pour des marques et commerces fictifs afin d'illustrer notre style.</p>
+  <div class="works">
+
+    <div class="work"><figure>
+      <div class="flyer">
+        <div><div class="top">CAFÉ LUMO · EXEMPLE</div><h4>Good Coffee,<br><em>Good Mood</em></h4></div>
+        <div class="cup"></div>
+        <ul><li>Cafés</li><li>Pâtisseries</li><li>Boissons fraîches</li></ul>
+        <div class="mark">Création de démonstration — marque fictive</div>
+      </div>
+      <figcaption><div class="kind">Flyer promotionnel</div><h3>Café Lumo</h3><p>Un flyer chaleureux et gourmand pour un coffee shop.</p><span class="ben">Attirez plus de clients</span></figcaption>
+    </figure></div>
+
+    <div class="work"><figure>
+      <div class="game">
+        <h4>Play<br><b>Bigger</b></h4>
+        <svg viewBox="0 0 200 120" fill="none" stroke="#6ee7ff" stroke-width="4" stroke-linejoin="round"><path d="M50 30h100c22 0 36 30 40 62 2 16-12 24-24 14l-22-20H56l-22 20c-12 10-26 2-24-14 4-32 18-62 40-62z"/><circle cx="62" cy="60" r="10"/><path d="M140 52v16M132 60h16"/><circle cx="118" cy="62" r="4"/></svg>
+        <div><div class="chips"><span>Tournois</span><span>Communauté</span><span>Mises à jour</span></div><div class="cta" style="margin-top:12px">JOIN THE COMMUNITY</div></div>
+      </div>
+      <figcaption><div class="kind">Publication Instagram</div><h3>Play Bigger</h3><p>Un post gaming dynamique, manette générique, couleurs néon.</p><span class="ben">Engagez votre communauté</span></figcaption>
+    </figure></div>
+
+    <div class="work"><figure>
+      <div class="menu">
+        <h4>LE CARRÉ</h4><div style="text-align:center;font-size:11px;letter-spacing:.3em;color:#a89a62">CARTE · EXEMPLE</div><div class="rule"></div>
+        <h5>Boissons chaudes</h5>
+        <div class="l"><span>Espresso</span><span>2,00 €</span></div><div class="l"><span>Cappuccino</span><span>3,50 €</span></div><div class="l"><span>Chocolat chaud</span><span>3,80 €</span></div>
+        <h5>Boissons fraîches</h5>
+        <div class="l"><span>Limonade maison</span><span>3,50 €</span></div><div class="l"><span>Thé glacé</span><span>3,50 €</span></div>
+        <h5>Pâtisseries</h5>
+        <div class="l"><span>Croissant</span><span>1,40 €</span></div><div class="l"><span>Tarte du jour</span><span>4,50 €</span></div>
+      </div>
+      <figcaption><div class="kind">Menu sur mesure</div><h3>Le Carré</h3><p>Fond noir et or, hiérarchie claire, prix bien lisibles.</p><span class="ben">Valorisez votre offre</span></figcaption>
+    </figure></div>
+
+  </div>
+  <span class="demo">Marques et prix de ces exemples sont fictifs. Vos créations réelles les remplaceront ici, avec votre accord.</span>
+</div></section>
+
+<section id="tarifs"><div class="wrap">
+  <h2>Nos <span>tarifs</span></h2>
+  <p class="sub">Des prix simples et transparents pour démarrer.</p>
+  <div class="grid4">
+    <div class="price"><h3>Affiche promotionnelle</h3><div class="n">20 €</div><div class="u">le visuel</div></div>
+    <div class="price"><h3>Pack 5 publications</h3><div class="n">40 €</div><div class="u">soit 8 € le visuel</div></div>
+    <div class="price"><h3>Menu de restaurant</h3><div class="n">50 €</div><div class="u">le menu</div></div>
+    <div class="price"><h3>Pack 10 visuels premium</h3><div class="n">80 €</div><div class="u">soit 8 € le visuel</div></div>
+  </div>
+  <div class="incl">
+    <div>Modifications<small>[À définir : nombre d'allers-retours inclus]</small></div>
+    <div>Délai de livraison<small>[À définir : délai réel]</small></div>
+    <div>Formats livrés<small>PNG, PDF pour l'impression [à confirmer]</small></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Comment <span>ça se passe</span></h2>
+  <p class="sub">Un accompagnement personnalisé, de la demande à la livraison.</p>
+  <div class="steps">
+    <div class="step"><h3>Brief</h3><p>Vous décrivez votre commerce, votre besoin et vos couleurs.</p></div>
+    <div class="step"><h3>Création</h3><p>Je réalise une proposition sur mesure.</p></div>
+    <div class="step"><h3>Ajustements</h3><p>Vous demandez les retouches nécessaires.</p></div>
+    <div class="step"><h3>Livraison</h3><p>Fichiers prêts pour le web et l'impression.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+  <div class="big">Donnez une nouvelle<br>dimension à votre image</div>
+  <p class="sub" style="margin:0 auto">Offre de lancement pour les premiers clients. Parlons de votre projet.</p>
+  <div class="links">
+    <a href="mailto:contact@novara-studio.fr">contact@novara-studio.fr</a>
+    <a href="https://www.instagram.com/novara.studio">@novara.studio</a>
+    <a href="https://linktr.ee/novara.studio">linktr.ee/novara.studio</a>
+  </div>
+  <a class="btn fill" href="mailto:contact@novara-studio.fr">Écrire à NOVARA</a>
+</div></section>
+
+<footer>© NOVARA Studio · France · Créer • Communiquer • Développer</footer>
+</body>
+</html>
